@@ -20,13 +20,14 @@ const Portfolio: React.FC = () => {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   const [showCerts, setShowCerts] = useState(false);
   const skills = [
-    { category: 'Infrastructure & Operations', items: ['IIS', 'Windows Server environments', 'PHP CLI', 'Troubleshooting'] },
-    { category: 'Automation & Development Tools', items: ['SQL Server Agent', 'Git', 'Robot Framework', 'Selenium'] },
-    { category: 'Programming & Query Languages', items: ['SQL', 'Python', 'PHP', 'C#', 'JavaScript', 'TypeScript'] },
-    { category: 'Cloud Fundamentals', items: ['IaaS', 'PaaS', 'SaaS', 'Shared responsibility', 'Scalability'] },
-    { category: 'Databases', items: ['Microsoft SQL Server', 'MySQL', 'Supabase', 'Firebase Firestore'] },
-    { category: 'Web Technologies', items: ['PHP MVC', 'ASP.NET Core MVC', 'HTML', 'CSS', 'React', 'Express.js'] },
-    { category: 'Networking & Security', items: ['Networking fundamentals', 'Network defense', 'Role-based access control'] },
+    { category: 'Programming Languages', items: ['C#', 'PHP', 'JavaScript', 'TypeScript', 'Python', 'SQL'] },
+    { category: 'Frontend Development', items: ['React', 'HTML', 'CSS', 'Tailwind CSS'] },
+    { category: 'Backend Development', items: ['ASP.NET Core MVC', 'PHP MVC', 'Express.js', 'System integration'] },
+    { category: 'Databases', items: ['Microsoft SQL Server', 'MySQL', 'Supabase', 'Firebase Firestore', 'Stored procedures'] },
+    { category: 'Software Testing & QA', items: ['Robot Framework', 'Selenium', 'Manual testing', 'Regression testing'] },
+    { category: 'Development & Automation', items: ['Git', 'SQL Server Agent', 'PHP CLI', 'Process automation'] },
+    { category: 'Deployment & Infrastructure', items: ['IIS', 'Windows Server environments', 'Troubleshooting', 'Cloud fundamentals (IaaS, PaaS, SaaS)'] },
+    { category: 'Security & Access Control', items: ['Role-based access control', 'Networking fundamentals', 'Network defense'] },
     { category: 'Data Analysis & Reporting', items: ['Microsoft Excel', 'Power BI (Basic)', 'Tableau', 'R (RStudio)'] }
   ];
 
@@ -64,12 +65,12 @@ const Portfolio: React.FC = () => {
   const navigation = ['Home', 'About', 'Experience', 'Projects', 'Skills', 'Contact'];
   const experience = [
     { title: 'Junior Web Developer', company: 'Joyson Safety Systems Philippines', date: 'Jun 2026 – Present', details: [
-      'Develop and maintain enterprise applications across development and production environments using PHP MVC, ASP.NET Core MVC, C#, JavaScript, and SQL Server.',
-      'Support application deployment, IIS configuration, PHP runtime upgrades, and application maintenance.',
-      'Configure and troubleshoot scheduled processes using SQL Server Agent and PHP CLI.',
-      'Investigate application, database, and server configuration issues through log analysis and technical troubleshooting.',
-      'Develop and test SQL scripts to synchronize employee records across internal systems and maintain data consistency.',
-      'Maintain role-based access controls, approval workflows, and reporting features to support operational requirements.' ] },
+      'Develop, enhance, and maintain enterprise web applications using PHP MVC, ASP.NET Core MVC, C#, JavaScript, and SQL Server.',
+      'Implement business features, approval workflows, role-based access controls, and reporting modules to support operational requirements.',
+      'Develop and optimize SQL scripts and stored procedures for data processing, employee record synchronization, and system integration.',
+      'Automate recurring business processes using SQL Server Agent and PHP CLI.',
+      'Investigate and resolve application and database issues through debugging, log analysis, and testing.',
+      'Support application deployments, IIS configuration, and runtime upgrades across development and production environments.' ] },
     { title: 'QA Automation Engineer Intern', company: 'Finastra', date: 'Dec 2025 – May 2026', details: [
       'Developed automated tests for banking applications using Robot Framework and Selenium.',
       'Performed manual, UI, and regression testing to evaluate application functionality and reliability.',
@@ -112,12 +113,12 @@ const Portfolio: React.FC = () => {
           <div>
           <p className="mb-5 text-sm text-zinc-600 dark:text-zinc-400">Laguna, Philippines</p>
           <h1 className="max-w-3xl text-4xl font-semibold tracking-tight sm:text-6xl">Lawrence Mark Dural</h1>
-          <p className="mt-4 text-lg text-zinc-700 dark:text-zinc-300">Junior Web Developer · BS Information Technology</p>
+          <p className="mt-4 text-lg text-zinc-700 dark:text-zinc-300">Junior Web Developer · Software Engineering & Full-Stack Development</p>
           <p className="mt-6 max-w-2xl leading-relaxed text-zinc-600 dark:text-zinc-400">
-            I develop and maintain business applications, work with databases,
-            and automate internal processes. I'm currently expanding my
-            knowledge of cloud computing, infrastructure, and automation,
-            with the goal of pursuing a career in cloud engineering.
+            I develop and maintain business applications, build database-driven solutions,
+            and automate internal processes. My interests include full-stack development,
+            software engineering, and building reliable, maintainable applications
+            that solve real-world business problems.
           </p>          <div className="mt-8 flex flex-wrap items-center gap-5 text-sm">
             <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="rounded-md bg-zinc-900 dark:bg-zinc-100 px-4 py-2.5 font-medium text-white dark:text-zinc-900 hover:bg-zinc-700 dark:hover:bg-zinc-300">View resume <ArrowUpRight className="inline" size={15}/></a>
             <a href="https://github.com/lawrencedural" className="text-zinc-700 dark:text-zinc-300 hover:text-zinc-950 dark:hover:text-white" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
@@ -133,8 +134,8 @@ const Portfolio: React.FC = () => {
           <h2 className="mb-6 text-2xl font-semibold">About me</h2>
           <div className="grid gap-8 md:grid-cols-[2fr_1fr]">
             <div className="space-y-4 leading-relaxed text-zinc-600 dark:text-zinc-400">
-              <p>I studied Information Technology at De La Salle University and currently work as a Junior Web Developer at Joyson Safety Systems Philippines.</p>
-              <p>My work involves maintaining internal systems, troubleshooting application and database issues, and supporting scheduled jobs. Before joining Joyson, I interned at Finastra in QA automation and at Madison 88 in application development.</p>
+              <p>I am an Information Technology graduate from De La Salle University, currently working as a Junior Web Developer at Joyson Safety Systems Philippines. My experience spans full-stack development, database management, system integration, and software testing.</p>
+              <p>I develop and enhance enterprise applications, implement business workflows, and automate recurring processes. Before joining Joyson, I gained experience in QA automation at Finastra and application development at Madison 88. I aim to grow as a Software Engineer by building reliable software and continuously improving my technical and problem-solving skills.</p>
             </div>
             <div className="portfolio-card p-5 space-y-5 text-sm self-start">
               <div><h3 className="mb-2 font-medium">Education</h3><p>De La Salle University</p><p className="text-zinc-600 dark:text-zinc-400">BS Information Technology · 2021–2026</p><p className="text-zinc-600 dark:text-zinc-400">College of Computer Studies · GPA 2.9</p></div>
@@ -157,7 +158,7 @@ const Portfolio: React.FC = () => {
         </section>
         <section id="projects" className="portfolio-section scroll-mt-24"><div className="portfolio-inner">
           <h2 className="mb-2 text-2xl font-semibold">Projects</h2>
-          <p className="mb-6 text-sm text-zinc-600 dark:text-zinc-400">Capstone and selected internship work.</p>
+          <p className="mb-6 text-sm text-zinc-600 dark:text-zinc-400">Selected software development projects, including capstone and internship work.</p>
           <div className="mb-6 flex flex-wrap gap-2 text-sm">{categories.map(category => <button key={category} onClick={() => setActiveFilter(category)} aria-pressed={activeFilter === category} className={activeFilter === category ? 'portfolio-filter is-active' : 'portfolio-filter'}>{category}</button>)}</div>
           <div className="grid gap-4 sm:grid-cols-2">{filteredProjects.map(project => <button key={project.title} onClick={() => setSelectedProject(project)} className="portfolio-card portfolio-project p-6 text-left flex flex-col">
             <div className="flex items-start justify-between gap-3"><h3 className="font-semibold">{project.title}</h3><ArrowUpRight size={17} className="shrink-0 text-zinc-600 dark:text-zinc-400"/></div>
@@ -174,7 +175,7 @@ const Portfolio: React.FC = () => {
         </section>
         <section id="contact" className="portfolio-section scroll-mt-24"><div className="portfolio-inner">
           <div className="portfolio-contact"><h2 className="mb-4 text-2xl font-semibold">Contact</h2>
-          <p className="mb-4 text-zinc-600 dark:text-zinc-400">Feel free to reach out about job opportunities or projects.</p>
+          <p className="mb-4 text-zinc-600 dark:text-zinc-400">I am open to Software Engineer, Backend Developer, and Full-Stack Developer opportunities. Feel free to reach out about roles, projects, or collaborations.</p>
           <a href="mailto:duralmacky@gmail.com" className="text-zinc-800 dark:text-zinc-200 underline underline-offset-4">duralmacky@gmail.com</a><div className="mt-5 flex flex-wrap gap-5 text-sm"><a href="https://github.com/lawrencedural" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/lawrence-mark-dural-7b7187316/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div>
         </div>
         </section>
